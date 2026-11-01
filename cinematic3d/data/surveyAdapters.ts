@@ -118,3 +118,4 @@ export async function readSurveyFile(file: File, { signal }: { signal?: AbortSig
 
     return reader(file, { signal });
 }
+
