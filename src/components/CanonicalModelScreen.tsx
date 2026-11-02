@@ -610,3 +610,4 @@ export const CanonicalModelScreen: React.FC<CanonicalModelScreenProps> = ({
     </div>
   );
 };
+
