@@ -310,3 +310,4 @@ export const LogPanel: React.FC = () => {
     </div>
   );
 };
+
