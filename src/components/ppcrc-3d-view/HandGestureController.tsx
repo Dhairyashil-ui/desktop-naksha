@@ -811,3 +811,4 @@ export const HandGestureController: React.FC<HandGestureControllerProps> = ({
     </div>
   );
 };
+
