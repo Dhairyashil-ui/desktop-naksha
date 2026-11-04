@@ -45,4 +45,3 @@ export const setBackendUrl = (url: string) => {
     window.location.reload();
   }
 };
-
