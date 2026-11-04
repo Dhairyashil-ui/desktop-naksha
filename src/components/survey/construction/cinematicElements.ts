@@ -1179,3 +1179,4 @@ export function createStrataPropertyUnits() {
 
   return { strataGroup, totalUnits: unitDefs.length, units: unitDefs };
 }
+
