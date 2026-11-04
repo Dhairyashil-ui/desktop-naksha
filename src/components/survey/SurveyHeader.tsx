@@ -143,3 +143,4 @@ export const SurveyHeader: React.FC<SurveyHeaderProps> = ({
     </header>
   );
 };
+
