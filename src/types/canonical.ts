@@ -492,3 +492,4 @@ export function getCanonicalTree(project?: CanonicalProject): CanonicalTreeNode 
     ]
   };
 }
+
