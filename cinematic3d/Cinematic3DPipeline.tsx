@@ -499,4 +499,3 @@ export const Cinematic3DPipeline: React.FC<Cinematic3DPipelineProps> = ({
 };
 
 export default Cinematic3DPipeline;
-
