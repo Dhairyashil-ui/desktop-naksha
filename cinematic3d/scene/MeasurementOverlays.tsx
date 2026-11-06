@@ -103,4 +103,3 @@ export default function MeasurementOverlays({ options }: MeasurementOverlaysProp
         </group>
     );
 }
-
