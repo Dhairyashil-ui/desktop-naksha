@@ -267,4 +267,3 @@ export function engineeringCoordinates(point: { x: number; y: number; z: number 
         height: origin.height + point.y
     };
 }
-
