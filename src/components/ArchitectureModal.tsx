@@ -194,4 +194,3 @@ export const ArchitectureModal: React.FC<ArchitectureModalProps> = ({ isOpen, on
     </div>
   );
 };
-
