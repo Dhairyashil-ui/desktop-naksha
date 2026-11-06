@@ -410,4 +410,3 @@ export const DataInputsScreen: React.FC<DataInputsScreenProps> = ({
     </div>
   );
 };
-
