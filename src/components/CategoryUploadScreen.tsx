@@ -391,4 +391,3 @@ export const CategoryUploadScreen: React.FC<CategoryUploadScreenProps> = ({
     </div>
   );
 };
-
