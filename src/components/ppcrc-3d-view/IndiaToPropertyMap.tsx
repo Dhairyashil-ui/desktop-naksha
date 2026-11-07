@@ -650,4 +650,3 @@ export const IndiaToPropertyMap: React.FC<IndiaToPropertyMapProps> = ({
     </div>
   );
 };
-
