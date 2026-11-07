@@ -136,4 +136,3 @@ export const NewProjectScreen: React.FC<NewProjectScreenProps> = ({ onCreateProj
     </div>
   );
 };
-
