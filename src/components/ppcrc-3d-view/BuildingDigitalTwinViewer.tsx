@@ -1936,4 +1936,3 @@ export const BuildingDigitalTwinViewer: React.FC<BuildingDigitalTwinViewerProps>
     </div>
   );
 };
-
