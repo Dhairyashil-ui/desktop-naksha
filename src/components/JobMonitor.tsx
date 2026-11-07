@@ -265,4 +265,3 @@ export const JobMonitor: React.FC = () => {
     </aside>
   );
 };
-
