@@ -774,4 +774,3 @@ function generateDeterministicScan(): SceneLayersData {
     units
   };
 }
-
