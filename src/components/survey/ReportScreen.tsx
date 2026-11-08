@@ -267,4 +267,3 @@ export const ReportScreen: React.FC<ReportScreenProps> = ({
     </div>
   );
 };
-
