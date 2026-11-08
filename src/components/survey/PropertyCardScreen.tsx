@@ -417,4 +417,3 @@ export const PropertyCardScreen: React.FC<PropertyCardScreenProps> = ({
     </div>
   );
 };
-
