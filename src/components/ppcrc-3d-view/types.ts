@@ -137,4 +137,3 @@ export interface PropertyDetailsPanelProps {
   showPointCloud?: boolean;
   onReplayConstruction?: () => void;
 }
-
