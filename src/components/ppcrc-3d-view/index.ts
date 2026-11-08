@@ -15,4 +15,3 @@ export {
   ULPIN_FORMATTED
 } from './pccrcRoomCadastre';
 export * from './types';
-
