@@ -570,4 +570,3 @@ export const InputsDeckScreen: React.FC<InputsDeckScreenProps> = ({
     </div>
   );
 };
-
