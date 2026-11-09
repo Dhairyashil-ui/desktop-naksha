@@ -135,4 +135,3 @@ export const CinematicMiniScreen: React.FC<CinematicMiniScreenProps> = ({
     </div>
   );
 };
-
