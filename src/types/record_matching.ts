@@ -65,4 +65,3 @@ export interface RecordMatchingSummaryResponse {
   match_percentage: number;
   units: UnitRecordMatchData[];
 }
-
