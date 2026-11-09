@@ -245,4 +245,3 @@ export const UlpinScreen: React.FC<UlpinScreenProps> = ({
     </div>
   );
 };
-
