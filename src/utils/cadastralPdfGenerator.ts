@@ -767,4 +767,3 @@ export function downloadBhuNakshaSanadPdf(
   const fileName = `BHUNAKSHA_3D_PROPERTY_SANAD_${activeUlpin}.pdf`;
   doc.save(fileName);
 }
-
