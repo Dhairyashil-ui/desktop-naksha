@@ -265,4 +265,3 @@ export const ValidationStageScreen: React.FC<ValidationStageScreenProps> = ({
     </div>
   );
 };
-
