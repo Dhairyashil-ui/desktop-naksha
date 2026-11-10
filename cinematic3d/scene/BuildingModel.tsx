@@ -234,3 +234,4 @@ export default function BuildingModel(props: BuildingProps) {
         </group>
     );
 }
+
