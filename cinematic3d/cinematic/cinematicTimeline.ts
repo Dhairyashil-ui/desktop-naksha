@@ -275,3 +275,4 @@ export function formatTime(seconds: number): string {
 export function phaseIndex(id: string): number {
     return stages.findIndex(stage => stage.id === id);
 }
+
