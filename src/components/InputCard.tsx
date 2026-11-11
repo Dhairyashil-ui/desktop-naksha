@@ -138,3 +138,4 @@ export const InputCard: React.FC<InputCardProps> = ({ channel, onSelect }) => {
     </div>
   );
 };
+
