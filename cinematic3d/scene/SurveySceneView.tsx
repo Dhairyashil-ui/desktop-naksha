@@ -131,3 +131,4 @@ export default function SurveySceneView(props: SurveySceneViewProps) {
         </Canvas>
     );
 }
+
