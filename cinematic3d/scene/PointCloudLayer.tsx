@@ -298,3 +298,4 @@ export default function PointCloudLayer({ source, options, onSelect }: PointClou
         </group>
     );
 }
+
