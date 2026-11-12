@@ -488,3 +488,4 @@ export const Property3DViewer: React.FC<Property3DViewerProps> = ({
     </div>
   );
 };
+
