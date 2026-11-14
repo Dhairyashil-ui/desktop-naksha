@@ -129,3 +129,4 @@ export const AssignedParcelsScreen: React.FC<AssignedParcelsScreenProps> = ({ on
     </div>
   );
 };
+
