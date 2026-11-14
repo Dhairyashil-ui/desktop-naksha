@@ -655,3 +655,4 @@ export const PropertyDetailsPanel: React.FC<PropertyDetailsPanelProps> = ({
     </div>
   );
 };
+
