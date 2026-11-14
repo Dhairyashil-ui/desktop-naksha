@@ -422,4 +422,3 @@ export const Property3DScreen: React.FC<Property3DScreenProps> = ({ parcel, onGe
     </div>
   );
 };
-
