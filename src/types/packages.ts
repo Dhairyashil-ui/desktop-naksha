@@ -48,3 +48,4 @@ export interface DeliverablePackagesSummary {
   total_size_mb: number;
   packages: DeliverablePackage[];
 }
+
