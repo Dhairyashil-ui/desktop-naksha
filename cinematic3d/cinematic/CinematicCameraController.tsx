@@ -90,4 +90,3 @@ export default function CinematicCameraController() {
 
     return null;
 }
-
