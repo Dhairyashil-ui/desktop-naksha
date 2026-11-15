@@ -260,3 +260,4 @@ export function logCadastralStep(stepName: string, detail: string, metrics?: Rec
   console.log(`${getTimestamp()} [STATUS] Pipeline Stage Verified & Operational [OK]`);
   console.log(`${getTimestamp()} --------------------------------------------------------------------------------`);
 }
+
