@@ -295,4 +295,3 @@ export function normalSegments(limit = 700): Float32Array {
 
     return new Float32Array(result);
 }
-
