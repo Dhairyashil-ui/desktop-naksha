@@ -247,4 +247,3 @@ export default function AcquisitionSystem({ images }: AcquisitionProps) {
         </group>
     );
 }
-
