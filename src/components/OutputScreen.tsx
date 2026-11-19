@@ -193,4 +193,3 @@ export const OutputScreen: React.FC<OutputScreenProps> = ({ onBack }) => {
     </div>
   );
 };
-
