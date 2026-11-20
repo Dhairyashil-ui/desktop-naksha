@@ -235,4 +235,3 @@ export const Viewport2D3D: React.FC = () => {
     </div>
   );
 };
-
