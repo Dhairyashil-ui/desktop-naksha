@@ -599,4 +599,3 @@ export const RecordMatchingScreen: React.FC<RecordMatchingScreenProps> = ({
     </div>
   );
 };
-
