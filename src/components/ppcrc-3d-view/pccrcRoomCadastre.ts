@@ -256,4 +256,3 @@ export const getRoomCadastre = (roomCode: string): RoomCadastreRecord => {
   }
   return ROOM_101_CADASTRE;
 };
-
