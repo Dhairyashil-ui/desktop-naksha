@@ -20,6 +20,7 @@ export const IndiaToPropertyMap: React.FC<IndiaToPropertyMapProps> = ({
   isZoomed,
   aerialImageUrl = '/pccrc_building_centered_aerial.jpg',
   onZoomComplete,
+
   targetCoords = PCCRC_COORDS
 
 
