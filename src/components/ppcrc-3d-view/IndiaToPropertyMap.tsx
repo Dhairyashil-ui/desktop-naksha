@@ -3,8 +3,8 @@
 // Search Action: Cinematic Fly-to Zoom into Target Property (PCCRC Hinjawadi, Pune)
 
 import React, { useEffect, useRef, useState } from 'react';
-import { 
-  Satellite, 
+import {
+  Satellite,
   ShieldCheck
 } from 'lucide-react';
 import { IndiaToPropertyMapProps } from './types';
@@ -21,6 +21,9 @@ export const IndiaToPropertyMap: React.FC<IndiaToPropertyMapProps> = ({
   aerialImageUrl = '/pccrc_building_centered_aerial.jpg',
   onZoomComplete,
   targetCoords = PCCRC_COORDS
+
+
+
 }) => {
   const containerRef = useRef<HTMLDivElement | null>(null);
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
@@ -137,7 +140,7 @@ export const IndiaToPropertyMap: React.FC<IndiaToPropertyMapProps> = ({
                     maximumLevel: 19
                   })
                 );
-              } catch {}
+              } catch { }
             }
           }
 
@@ -214,8 +217,8 @@ export const IndiaToPropertyMap: React.FC<IndiaToPropertyMapProps> = ({
       const elapsed = now - startTime;
       const progress = Math.min(elapsed / duration, 1);
       // Smooth majestic cubic in-out easing
-      const eased = progress < 0.5 
-        ? 4 * progress * progress * progress 
+      const eased = progress < 0.5
+        ? 4 * progress * progress * progress
         : 1 - Math.pow(-2 * progress + 2, 3) / 2;
 
       setZoomProgress(eased);
@@ -311,7 +314,7 @@ export const IndiaToPropertyMap: React.FC<IndiaToPropertyMapProps> = ({
             const indiaScale = (1 - zoomProgress * 1.5) * Math.min(w, h) * 0.45;
             ctx.save();
             ctx.translate(indiaCX, indiaCY - 20);
-            
+
             ctx.shadowColor = '#0284c7';
             ctx.shadowBlur = 18;
             ctx.strokeStyle = '#38bdf8';
@@ -498,7 +501,7 @@ export const IndiaToPropertyMap: React.FC<IndiaToPropertyMapProps> = ({
   }, [cesiumActive, zoomProgress, flyStage]);
 
   return (
-    <div 
+    <div
       ref={containerRef}
       style={{
         position: 'relative',
@@ -513,20 +516,20 @@ export const IndiaToPropertyMap: React.FC<IndiaToPropertyMapProps> = ({
       }}
     >
       {/* 1. CesiumJS Container */}
-      <div 
-        ref={cesiumContainerRef} 
-        style={{ 
-          position: 'absolute', 
-          inset: 0, 
-          width: '100%', 
+      <div
+        ref={cesiumContainerRef}
+        style={{
+          position: 'absolute',
+          inset: 0,
+          width: '100%',
           height: '100%',
           opacity: cesiumActive ? 1 : 0,
           transition: 'opacity 0.6s ease'
-        }} 
+        }}
       />
 
       {/* 2. Interactive 2D/3D Fallback & Telemetry Canvas */}
-      <canvas 
+      <canvas
         ref={canvasRef}
         style={{
           position: 'absolute',
